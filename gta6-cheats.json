@@ -1,0 +1,1111 @@
+{
+  "source": "https://gtacheats6.com/",
+  "updated": "2026-11-22",
+  "game": "Grand Theft Auto VI",
+  "platforms": [
+    "PS5",
+    "Xbox Series X|S"
+  ],
+  "license": "CC BY 4.0",
+  "attribution": "https://gtacheats6.com/",
+  "notes": [
+    "Unofficial fan reference, not affiliated with Rockstar Games or Take-Two Interactive.",
+    "This is a code reference only: no downloads, trainers, APKs, launchers, or playable game. GTA 6 has no browser or PC version in the source material.",
+    "Grand Theft Auto VI launched on 19 November 2026 for PlayStation 5 and Xbox Series X|S with 61 cheats, entered through the in-game phone rather than a cheat console.",
+    "Every code is taken from the Progress > Cheats list on a retail PS5 and Xbox Series X|S build, as published on gtacheats6.com. 17 of the 61 D-pad sequences are confirmed; the other 44 are listed with their unlock requirement but no public combo, so ps5 and xbox are null.",
+    "Two gates stand between you and any cheat. First, all 91 story missions: the Cheats menu does not exist before the credits. Second, each cheat's own unlock requirement.",
+    "Entry is the same four steps after those gates: press D-pad UP for the in-game phone; hold L1 (LB on Xbox); tap R1 (RB on Xbox) once while keeping the left shoulder button held; then tap that cheat's D-pad sequence. The cheat fires on the last input; there is no confirm button.",
+    "The D-pad sequences are identical on PS5 and Xbox Series X|S. Only the shoulder buttons change: L1 and R1 on PlayStation, LB and RB on Xbox.",
+    "An active cheat blocks manual saving and switches off trophies and achievements for the rest of that session. Only a clean save gets them back.",
+    "GTA 6 has no phone-number cheats, no true god mode or invincibility toggle, and no money generator. The only money cheat is $250,000, and it cannot be saved permanently.",
+    "Dataset date follows the latest entry on https://gtacheats6.com/updates (22 November 2026). Check that page for later corrections."
+  ],
+  "entry": {
+    "ps5": [
+      "Finish all 91 story missions so Progress > Cheats exists.",
+      "Complete that cheat's individual unlock requirement.",
+      "Press D-pad UP to open the in-game phone.",
+      "Hold L1, then tap R1 once while keeping L1 held.",
+      "Tap the D-pad sequence. The cheat triggers on the final arrow; no confirm press."
+    ],
+    "xbox": [
+      "Finish all 91 story missions so Progress > Cheats exists.",
+      "Complete that cheat's individual unlock requirement.",
+      "Press D-pad UP to open the in-game phone.",
+      "Hold LB, then tap RB once while keeping LB held.",
+      "Tap the D-pad sequence. The cheat triggers on the final arrow; no confirm press."
+    ]
+  },
+  "counts": {
+    "total": 61,
+    "confirmed": 17,
+    "unconfirmed": 44,
+    "story_missions_to_unlock_menu": 91,
+    "by_category": {
+      "Player": 10,
+      "Combat": 11,
+      "Spawn Vehicle": 21,
+      "Environment": 3,
+      "Screen Filter": 16
+    },
+    "confirmed_by_category": {
+      "Player": 4,
+      "Combat": 6,
+      "Spawn Vehicle": 3,
+      "Environment": 1,
+      "Screen Filter": 3
+    },
+    "unconfirmed_by_category": {
+      "Player": 6,
+      "Combat": 5,
+      "Spawn Vehicle": 18,
+      "Environment": 2,
+      "Screen Filter": 13
+    }
+  },
+  "categories": [
+    {
+      "name": "Player",
+      "slug": "player",
+      "total": 10,
+      "note": "Health, money, armor, focus and the parachute. Two of these only show up after the credits roll."
+    },
+    {
+      "name": "Combat",
+      "slug": "combat",
+      "total": 11,
+      "note": "Ammo, explosive weapons and the physics-breaking ones. These three ammo codes share the same first six inputs."
+    },
+    {
+      "name": "Spawn Vehicle",
+      "slug": "vehicles",
+      "total": 21,
+      "note": "One cheat per vehicle, from the Bravado Banshee to the Hauners Rhino Tank. Most unlock through the post-story challenge set."
+    },
+    {
+      "name": "Environment",
+      "slug": "environment",
+      "total": 3,
+      "note": "Time and weather. Handy for screenshots, and the only category that changes the world rather than your loadout."
+    },
+    {
+      "name": "Screen Filter",
+      "slug": "screen-filters",
+      "total": 16,
+      "note": "Cosmetic filters. They change how Vice City looks, not how it plays."
+    }
+  ],
+  "cheats": [
+    {
+      "id": "250000",
+      "name": "$250,000",
+      "category": "Player",
+      "effect": "Instantly adds $250,000 to your wallet.",
+      "unlock": "Finish the story (all 91 missions).",
+      "ps5": [
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "LEFT",
+        "DOWN",
+        "RIGHT"
+      ],
+      "xbox": [
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "LEFT",
+        "DOWN",
+        "RIGHT"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/money-cheats"
+    },
+    {
+      "id": "drunk",
+      "name": "Drunk",
+      "category": "Player",
+      "effect": "Makes you and your partner drunk, with swaying movement and a blurred camera.",
+      "unlock": "Spend $2,500 on alcohol.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "raise-heat-level",
+      "name": "Raise Heat Level",
+      "category": "Player",
+      "effect": "Raises your heat level across the whole map.",
+      "unlock": "Lose a 3-star wanted level 25 times.",
+      "ps5": [
+        "LEFT",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "UP",
+        "DOWN",
+        "UP"
+      ],
+      "xbox": [
+        "LEFT",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "UP",
+        "DOWN",
+        "UP"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "raise-wanted-level",
+      "name": "Raise Wanted Level",
+      "category": "Player",
+      "effect": "Raises your wanted level across the map.",
+      "unlock": "Lose a 3-star wanted level 50 times.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "unlimited-focus",
+      "name": "Unlimited Focus",
+      "category": "Player",
+      "effect": "Focus never runs out, so slow-motion aiming and driving stay available.",
+      "unlock": "Finish the story (all 91 missions).",
+      "ps5": [
+        "DOWN",
+        "UP",
+        "UP",
+        "DOWN",
+        "UP",
+        "DOWN",
+        "UP",
+        "DOWN",
+        "UP",
+        "RIGHT"
+      ],
+      "xbox": [
+        "DOWN",
+        "UP",
+        "UP",
+        "DOWN",
+        "UP",
+        "DOWN",
+        "UP",
+        "DOWN",
+        "UP",
+        "RIGHT"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "no-fall-damage",
+      "name": "No Fall Damage",
+      "category": "Player",
+      "effect": "You take no damage from falls, however far you drop.",
+      "unlock": "Survive a freefall of 40 feet or more 20 times.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/invincibility-cheats"
+    },
+    {
+      "id": "parachute",
+      "name": "Parachute",
+      "category": "Player",
+      "effect": "Adds a parachute to your loadout.",
+      "unlock": "Complete 50 skydives or BASE jumps from 300 feet or higher.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "body-armor",
+      "name": "Body Armor",
+      "category": "Player",
+      "effect": "Adds body armor to your loadout.",
+      "unlock": "Complete 100 workouts.",
+      "ps5": [
+        "DOWN",
+        "UP",
+        "LEFT",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "DOWN",
+        "DOWN"
+      ],
+      "xbox": [
+        "DOWN",
+        "UP",
+        "LEFT",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "DOWN",
+        "DOWN"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/invincibility-cheats"
+    },
+    {
+      "id": "repair-vehicle",
+      "name": "Repair Vehicle",
+      "category": "Player",
+      "effect": "Fully repairs the vehicle you are currently in.",
+      "unlock": "Finish 1st in 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/invincibility-cheats"
+    },
+    {
+      "id": "unlimited-nitrous",
+      "name": "Unlimited Nitrous",
+      "category": "Player",
+      "effect": "Nitrous and fuel never run out on vehicles.",
+      "unlock": "Complete 50 stunt jumps.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "max-ammo",
+      "name": "Max Ammo",
+      "category": "Combat",
+      "effect": "Fills every weapon's ammo to maximum.",
+      "unlock": "Win 25 bronze medals or better at the shooting ranges.",
+      "ps5": [
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "UP",
+        "DOWN",
+        "LEFT"
+      ],
+      "xbox": [
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "UP",
+        "DOWN",
+        "LEFT"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "infinite-ammo",
+      "name": "Infinite Ammo",
+      "category": "Combat",
+      "effect": "Ammo never runs out.",
+      "unlock": "Win 25 silver medals or better at the shooting ranges.",
+      "ps5": [
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "DOWN",
+        "DOWN",
+        "DOWN"
+      ],
+      "xbox": [
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "DOWN",
+        "DOWN",
+        "DOWN"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "no-reload",
+      "name": "No Reload",
+      "category": "Combat",
+      "effect": "Ammo never runs out and you never have to reload.",
+      "unlock": "Win 25 gold medals at the shooting ranges.",
+      "ps5": [
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "DOWN",
+        "DOWN",
+        "UP"
+      ],
+      "xbox": [
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "DOWN",
+        "DOWN",
+        "UP"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "all-explosive-weapons",
+      "name": "All Explosive Weapons",
+      "category": "Combat",
+      "effect": "Adds every explosive weapon to your loadout with full ammo.",
+      "unlock": "Not published yet (shown in Progress > Cheats in game).",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "incendiary-ammo",
+      "name": "Incendiary Ammo",
+      "category": "Combat",
+      "effect": "All of your ammo becomes incendiary.",
+      "unlock": "Not published yet (shown in Progress > Cheats in game).",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "exploding-bottles",
+      "name": "Exploding Bottles",
+      "category": "Combat",
+      "effect": "Bottles explode when damaged.",
+      "unlock": "Not published yet (shown in Progress > Cheats in game).",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "explosive-shotgun",
+      "name": "Explosive Shotgun",
+      "category": "Combat",
+      "effect": "Adds a Mason & Keen Shortstraw that fires explosive shells.",
+      "unlock": "Not published yet (shown in Progress > Cheats in game).",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "hauners-h-at",
+      "name": "Hauners H-AT",
+      "category": "Combat",
+      "effect": "Adds a Hauners H-AT launcher to your loadout.",
+      "unlock": "Not published yet (shown in Progress > Cheats in game).",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "attack-force",
+      "name": "Attack Force",
+      "category": "Combat",
+      "effect": "Bullets and melee attacks launch targets on impact.",
+      "unlock": "Finish the story.",
+      "ps5": [
+        "DOWN",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "UP",
+        "DOWN"
+      ],
+      "xbox": [
+        "DOWN",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "UP",
+        "DOWN"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "exploding-balls",
+      "name": "Exploding Balls",
+      "category": "Combat",
+      "effect": "Sports balls explode on impact.",
+      "unlock": "Hit 20 enemies with explosive damage.",
+      "ps5": [
+        "DOWN",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT"
+      ],
+      "xbox": [
+        "DOWN",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "vehicle-force",
+      "name": "Vehicle Force",
+      "category": "Combat",
+      "effect": "Vehicle collisions launch targets.",
+      "unlock": "Kill 25 enemies with vehicles.",
+      "ps5": [
+        "DOWN",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "DOWN"
+      ],
+      "xbox": [
+        "DOWN",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "DOWN"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "interstate-ambulance",
+      "name": "Interstate Ambulance",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns an Interstate Ambulance next to you.",
+      "unlock": "Discover it in Progress.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "airboat-09",
+      "name": "Airboat 09",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns an Airboat 09 next to you.",
+      "unlock": "Complete 5 survival challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "bravado-banshee",
+      "name": "Bravado Banshee",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Bravado Banshee next to you.",
+      "unlock": "Complete all combat challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "tuff-bmx",
+      "name": "Tuff BMX",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Tuff BMX next to you.",
+      "unlock": "Complete 5 fitness challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "maibatsu-boomazoom",
+      "name": "Maibatsu Boomazoom",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Maibatsu Boomazoom next to you.",
+      "unlock": "Complete 5 shopping challenges.",
+      "ps5": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "LEFT"
+      ],
+      "xbox": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "LEFT"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "nagasaki-carbon-rs",
+      "name": "Nagasaki Carbon RS",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Nagasaki Carbon RS next to you.",
+      "unlock": "Complete all exploration challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "65-vapid-dominator",
+      "name": "’65 Vapid Dominator",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a ’65 Vapid Dominator next to you.",
+      "unlock": "Complete all fitness challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "progen-emerus",
+      "name": "Progen Emerus",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Progen Emerus next to you.",
+      "unlock": "Complete all vehicle challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "inflatable-flamingo",
+      "name": "Inflatable Flamingo",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns an Inflatable Flamingo next to you.",
+      "unlock": "Destroy 50 cocaine flamingos.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "mtl-pumper",
+      "name": "MTL Pumper",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns an MTL Pumper next to you.",
+      "unlock": "Disputed between guides (Progress discovery vs. challenge group; check Progress > Cheats in game).",
+      "ps5": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "UP"
+      ],
+      "xbox": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "UP"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "vapid-stanier-g2-taxi",
+      "name": "Vapid Stanier G2 Taxi",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Vapid Stanier G2 Taxi next to you.",
+      "unlock": "Complete 5 sports challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "hauners-p-996-lazer",
+      "name": "Hauners P-996 Lazer",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Hauners P-996 Lazer next to you.",
+      "unlock": "Complete every challenge group.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "hvy-bulldozer",
+      "name": "HVY Bulldozer",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a heavy industrial HVY Bulldozer next to you.",
+      "unlock": "Discover the HVY Bulldozer in Progress.",
+      "ps5": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN"
+      ],
+      "xbox": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "lapwing-mallard",
+      "name": "Lapwing Mallard",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Lapwing Mallard next to you.",
+      "unlock": "Complete 5 vehicle challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "brimstone-golfer",
+      "name": "Brimstone Golfer",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Brimstone Golfer next to you.",
+      "unlock": "Complete all sports challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "hauners-rhino-tank",
+      "name": "Hauners Rhino Tank",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Hauners Rhino Tank next to you.",
+      "unlock": "Complete all survival challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "maibatsu-sanchez",
+      "name": "Maibatsu Sanchez",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Maibatsu Sanchez next to you.",
+      "unlock": "Complete 5 criminal challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "nagasaki-sea-sparrow",
+      "name": "Nagasaki Sea Sparrow",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Nagasaki Sea Sparrow next to you.",
+      "unlock": "Complete 5 exploration challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "speeder-700-gt",
+      "name": "Speeder 700 GT",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Speeder 700 GT next to you.",
+      "unlock": "Complete 5 combat challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "truffade-thrax",
+      "name": "Truffade Thrax",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Truffade Thrax next to you.",
+      "unlock": "Complete all shopping challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "western-zombie-bobber",
+      "name": "Western Zombie Bobber",
+      "category": "Spawn Vehicle",
+      "effect": "Spawns a Western Zombie Bobber next to you.",
+      "unlock": "Complete all criminal challenges.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/vehicle-cheats"
+    },
+    {
+      "id": "move-time-forward",
+      "name": "Move Time Forward",
+      "category": "Environment",
+      "effect": "Moves the time of day forward.",
+      "unlock": "Not published yet (shown in Progress > Cheats in game).",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "pause-time-of-day",
+      "name": "Pause Time of Day",
+      "category": "Environment",
+      "effect": "Freezes the time of day where it is.",
+      "unlock": "Not published yet (shown in Progress > Cheats in game).",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "cycle-weather",
+      "name": "Cycle Weather",
+      "category": "Environment",
+      "effect": "Cycles the weather to the next preset.",
+      "unlock": "Disputed between guides (story completion vs. post-story task; check Progress > Cheats in game).",
+      "ps5": [
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "RIGHT"
+      ],
+      "xbox": [
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "RIGHT"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/unlock-requirements"
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden Hour",
+      "category": "Screen Filter",
+      "effect": "Golden filter with a widescreen aspect ratio.",
+      "unlock": "Spend 4 hours holding hands.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "powdered-sugar",
+      "name": "Powdered Sugar",
+      "category": "Screen Filter",
+      "effect": "Turns the world white with sparkling highlights.",
+      "unlock": "Scan all space debris with WAiNK.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "pinhole",
+      "name": "Pinhole",
+      "category": "Screen Filter",
+      "effect": "Pinhole camera filter.",
+      "unlock": "Clear 25 gang operations with your partner.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "neon-jungle",
+      "name": "Neon Jungle",
+      "category": "Screen Filter",
+      "effect": "Applies neon highlights to the world.",
+      "unlock": "Discover all 16 Girlypop vehicles.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "yesteryear",
+      "name": "Yesteryear",
+      "category": "Screen Filter",
+      "effect": "Black and white CRT TV filter.",
+      "unlock": "Discover the Ridgway.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "cataclysm",
+      "name": "Cataclysm",
+      "category": "Screen Filter",
+      "effect": "Fills the world with murky smoke.",
+      "unlock": "Discover Martha's Vamos.",
+      "ps5": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "xbox": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "RIGHT"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "videotape",
+      "name": "Videotape",
+      "category": "Screen Filter",
+      "effect": "Videotape-style filter.",
+      "unlock": "Complete 50 activities with your partner.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "dark-mirror",
+      "name": "Dark Mirror",
+      "category": "Screen Filter",
+      "effect": "Flips the world upside down and turns it black.",
+      "unlock": "Earn $500,000 selling vehicles.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "migraine",
+      "name": "Migraine",
+      "category": "Screen Filter",
+      "effect": "Blurred, distorted filter.",
+      "unlock": "Survive 6 minutes at a 6-star wanted level.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "dollhouse",
+      "name": "Dollhouse",
+      "category": "Screen Filter",
+      "effect": "Vivid filter with a narrow aspect ratio.",
+      "unlock": "Spend 8 hours with your partner.",
+      "ps5": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "RIGHT"
+      ],
+      "xbox": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "RIGHT"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "bubblegum",
+      "name": "Bubblegum",
+      "category": "Screen Filter",
+      "effect": "Turns the world purple and yellow with sparkling highlights.",
+      "unlock": "Find all 24 Vice City Flamingos cards.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "fast-forward",
+      "name": "Fast Forward",
+      "category": "Screen Filter",
+      "effect": "Motion blur with faster cloud movement.",
+      "unlock": "Complete 50 meditations.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "fisheye",
+      "name": "Fisheye",
+      "category": "Screen Filter",
+      "effect": "Fisheye lens filter.",
+      "unlock": "Catch 100 fish.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "faded-glory",
+      "name": "Faded Glory",
+      "category": "Screen Filter",
+      "effect": "Colour CRT TV filter.",
+      "unlock": "Rob 50 stores with your partner.",
+      "ps5": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "RIGHT"
+      ],
+      "xbox": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "RIGHT"
+      ],
+      "confirmed": true,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "pixel-art",
+      "name": "Pixel Art",
+      "category": "Screen Filter",
+      "effect": "Pixelated filter.",
+      "unlock": "Earn $250,000 selling collectibles.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    },
+    {
+      "id": "hellscape",
+      "name": "Hellscape",
+      "category": "Screen Filter",
+      "effect": "Turns the world red and orange with a heat haze.",
+      "unlock": "Steal 100 police vehicles.",
+      "ps5": null,
+      "xbox": null,
+      "confirmed": false,
+      "page": "https://gtacheats6.com/screen-filter-cheats"
+    }
+  ]
+}
